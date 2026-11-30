@@ -554,14 +554,14 @@ files = [
 
 [[package]]
 name = "commitizen"
-version = "4.19.3"
+version = "4.20.1"
 description = "Python commitizen client tool"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["dev"]
 files = [
-    {file = "commitizen-4.19.3-py3-none-any.whl", hash = "sha256:d625e038cce66d92da20d24c2c366d410caca43966eba8ec036debf48fda2a68"},
-    {file = "commitizen-4.19.3.tar.gz", hash = "sha256:db77b1d521b5b9a16231a4fd5093d09ca519c5f170938806a784309b81938419"},
+    {file = "commitizen-4.20.1-py3-none-any.whl", hash = "sha256:47412baf5614445e733a1339573977e057c94327a735dd9bb7b1046937ae0ca9"},
+    {file = "commitizen-4.20.1.tar.gz", hash = "sha256:352833227ae3a34e5f892e94cc9499737b3d0f1ca985353340946fb470ced7bd"},
 ]
 
 [package.dependencies]
@@ -569,7 +569,7 @@ argcomplete = ">=1.12.1,<3.8"
 charset-normalizer = ">=2.1.0,<4"
 colorama = ">=0.4.1,<1.0"
 decli = ">=0.6.0,<1.0"
-deprecated = ">=1.2.13,<2"
+deprecated = ">=1.2.13,<4"
 jinja2 = ">=2.10.3"
 packaging = ">=26"
 prompt-toolkit = "!=3.0.52"
@@ -1036,22 +1036,25 @@ files = [
 
 [[package]]
 name = "genai-prices"
-version = "0.1.13"
+version = "0.2.5"
 description = "Calculate prices for calling LLM inference APIs."
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "genai_prices-0.1.13-py3-none-any.whl", hash = "sha256:6d2b40760a2f7f5e207bac9b98de0af80e60c58ead497872a5331a7cee610477"},
-    {file = "genai_prices-0.1.13.tar.gz", hash = "sha256:76c9e2dd3917fdacdf3bc562297c4591384142ea2283c477e1512fafa4e3a384"},
+    {file = "genai_prices-0.2.5-py3-none-any.whl", hash = "sha256:864883e3b52031840b8240283c0a3b4ba22315b588e7fe2876025e38194179fc"},
+    {file = "genai_prices-0.2.5.tar.gz", hash = "sha256:7e3ee897a16a39a1ac1cff328a3f9d839412f6f619028821dcb45b84338f5d3a"},
 ]
 
 [package.dependencies]
 httpx2 = ">=2.0"
-pydantic = ">=2.10"
+pydantic = [
+    {version = ">=2.10"},
+    {version = ">=2.14", markers = "python_version >= \"3.15\""},
+]
 
 [package.extras]
-cli = ["pydantic-settings (>=2.11)", "rich (>=14.3.2)", "rich-argparse (>=1.7.2)"]
+cli = ["pydantic-settings (>=2.11)", "rich (>=14.3.2)", "rich-argparse (>=1.8.0)"]
 
 [[package]]
 name = "gitdb"
@@ -1121,14 +1124,14 @@ urllib3 = ["packaging (>=20.0)", "urllib3 (>=1.26.15,<3.0.0)"]
 
 [[package]]
 name = "google-genai"
-version = "2.31.0"
+version = "2.34.0"
 description = "GenAI Python SDK"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "google_genai-2.31.0-py3-none-any.whl", hash = "sha256:c87b9d495a24b09dedb29b852a201bea69ecd0b3f6c2561dc68f4055451b1b90"},
-    {file = "google_genai-2.31.0.tar.gz", hash = "sha256:71518537de2ba967a61960cba844691dca3dd4ff07726c01a6917d132213541e"},
+    {file = "google_genai-2.34.0-py3-none-any.whl", hash = "sha256:a4cb02aebc4c357f863d2938132f0e3f7967fc5e00b8a4078673f68aad340665"},
+    {file = "google_genai-2.34.0.tar.gz", hash = "sha256:8e182cf3f73384167b96861cf0aef5102b5070f2db1ea11002879e913806ef37"},
 ]
 
 [package.dependencies]
@@ -1141,10 +1144,11 @@ requests = ">=2.28.1,<3.0.0"
 sniffio = "*"
 tenacity = ">=8.2.3,<9.2.0"
 typing-extensions = ">=4.14.0,<5.0.0"
-websockets = ">=13.0.0,<17.0"
+websockets = ">=13.0.0,<18.0"
 
 [package.extras]
 aiohttp = ["aiohttp (>=3.10.11,<4.0.0)"]
+httpx2 = ["httpx2 (>=2.0.0,<3.0.0)"]
 local-tokenizer = ["pillow", "protobuf", "sentencepiece (>=0.2.0)", "torch", "torchvision", "transformers"]
 pyopenssl = ["pyopenssl"]
 
@@ -2158,19 +2162,19 @@ files = [
 
 [[package]]
 name = "mistralai"
-version = "2.10.1"
+version = "3.2.0"
 description = "Python Client SDK for the Mistral AI API."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "mistralai-2.10.1-py3-none-any.whl", hash = "sha256:443b306392ae1e86edaec39dbafcf79deb735799a00abef4611531004e22b1b2"},
-    {file = "mistralai-2.10.1.tar.gz", hash = "sha256:43b61643ba4f120463e5faf7305a6f40eb29f8e3a21321893969e56c20ed3fbc"},
+    {file = "mistralai-3.2.0-py3-none-any.whl", hash = "sha256:66c1cd32e886b2bc55f67d61cdba6d8c2c38e68720a6b6d69bb3fe7b10034779"},
+    {file = "mistralai-3.2.0.tar.gz", hash = "sha256:b3f2139bde538fe8ed4a19e2adb624fd46dfd175b609231c0836bba21d738730"},
 ]
 
 [package.dependencies]
 eval-type-backport = ">=0.2.0"
-httpx = ">=0.28.1"
+httpx2 = ">=2.13.0"
 jsonpath-python = ">=1.0.6"
 opentelemetry-api = ">=1.33.1,<2.0.0"
 opentelemetry-semantic-conventions = ">=0.60b1"
@@ -2179,12 +2183,13 @@ python-dateutil = ">=2.8.2"
 typing-inspection = ">=0.4.0"
 
 [package.extras]
-agents = ["authlib (>=1.5.2,<2.0)", "griffe (>=1.7.3,<2.0)", "mcp (>=1.0,<2.0)"]
+agents = ["authlib (>=1.8.0,<2.0)", "griffe (>=1.7.3,<2.0)", "mcp (>=2.2.0,<3.0)"]
 gcp = ["google-auth (>=2.27.0)", "requests (>=2.32.3)"]
+mcp = ["mcp (>=2.2.0,<3.0)"]
 realtime = ["websockets (>=13.0)"]
 telemetry = ["opentelemetry-exporter-otlp-proto-http (>=1.33.1,<2.0.0)", "opentelemetry-sdk (>=1.33.1,<2.0.0)"]
 workflow-payload-compression = ["msgpack (>=1.1.0,<2.0.0)", "zstandard (>=0.25.0,<0.26)"]
-workflow-payload-encryption = ["cryptography (>=41.0.0,<47.0.0)"]
+workflow-payload-encryption = ["cryptography (>=50.0.0,<51.0.0)"]
 workflow-payload-offloading = ["aioboto3 (>=12.4.0,<13.0.0)", "azure-identity (>=1.25.0,<2.0.0)", "azure-storage-blob[aio] (>=12.28.0,<13.0.0)", "gcloud-aio-storage (>=9.3.0,<10.0.0)"]
 workflow-payload-offloading-azure = ["azure-identity (>=1.25.0,<2.0.0)", "azure-storage-blob[aio] (>=12.28.0,<13.0.0)"]
 workflow-payload-offloading-gcs = ["gcloud-aio-storage (>=9.3.0,<10.0.0)"]
@@ -2308,14 +2313,14 @@ files = [
 
 [[package]]
 name = "openai"
-version = "3.35.1"
+version = "3.60.0"
 description = "The official Python library for the openai API"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "openai-3.35.1-py3-none-any.whl", hash = "sha256:264fd0fafc889021f526b7c1e5a2df5ca3e8dea874738ecd31da666434f25967"},
-    {file = "openai-3.35.1.tar.gz", hash = "sha256:b33e6561b90586e450def8a388e7d364755325da6884fc71348be5542e043bd0"},
+    {file = "openai-3.60.0-py3-none-any.whl", hash = "sha256:476e79f256a4ce74848b7abae9f074352a69dca6e7e8987d565ee883a3b7e496"},
+    {file = "openai-3.60.0.tar.gz", hash = "sha256:077657587f7d2d55b943a135c3e183f87cf7dc66644caa3c0bbc2bde1fe65de9"},
 ]
 
 [package.dependencies]
@@ -2327,10 +2332,11 @@ sniffio = "*"
 typing-extensions = ">=4.14,<5"
 
 [package.extras]
-aiohttp = ["aiohttp (>=3.14.3)"]
+aiohttp = ["aiohttp (>=3.14.4)", "multidict (>=6.9.1)", "yarl (>=1.25.1)"]
 bedrock = ["botocore (>=1.40.0,<2)", "urllib3 (>=2.7.0,<3)"]
 datalib = ["numpy (>=1)", "pandas (>=1.2.3)"]
 realtime = ["websockets (>=13,<16)"]
+vertex = ["google-auth[requests] (>=2.36,<3)"]
 voice-helpers = ["numpy (>=2.0.2)", "sounddevice (>=0.5.1)"]
 
 [[package]]
@@ -2695,71 +2701,75 @@ timezone = ["tzdata ; platform_system == \"Windows\""]
 
 [[package]]
 name = "pydantic-ai-slim"
-version = "2.57.0"
+version = "2.77.0"
 description = "AI Agent Framework, the Pydantic way, slim package"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "pydantic_ai_slim-2.57.0-py3-none-any.whl", hash = "sha256:a07d732e09df8d51f22bd3be2ad45ab644721a904809a2481146bf5d7bb47c67"},
-    {file = "pydantic_ai_slim-2.57.0.tar.gz", hash = "sha256:2c5c150bcd097e6a1e267ea13e7f279a0b504d46b346a4e00b61e1996ad05372"},
+    {file = "pydantic_ai_slim-2.77.0-py3-none-any.whl", hash = "sha256:83642b33f343a4ee170cb986336226d18ab0b0da37581d76f8169b2c10e32a9d"},
+    {file = "pydantic_ai_slim-2.77.0.tar.gz", hash = "sha256:28ae793fb801145d97f7c7ea8e060b26e313f59e6d0972caaa147fe27827a6c0"},
 ]
 
 [package.dependencies]
-anthropic = {version = ">=1.12.1", optional = true, markers = "extra == \"anthropic\""}
+anthropic = {version = ">=1.15.0,<3", optional = true, markers = "extra == \"anthropic\""}
 anyio = ">=4.7.0"
-genai-prices = ">=0.1.13"
-google-genai = {version = ">=2.30.0", optional = true, markers = "extra == \"google\""}
+genai-prices = ">=0.2.4"
+google-genai = {version = ">=2.34.0,<3", optional = true, markers = "extra == \"google\""}
 griffelib = ">=2.0"
 httpx2 = ">=2.7"
-mistralai = {version = ">=2.9.2", optional = true, markers = "extra == \"mistral\""}
-openai = {version = ">=3.26.0", optional = true, markers = "extra == \"openai\""}
+mistralai = {version = ">=3.1.0,<4", optional = true, markers = "extra == \"mistral\""}
+openai = {version = ">=3.50.0,<4", optional = true, markers = "extra == \"openai\""}
 opentelemetry-api = ">=1.28.0"
 pydantic = ">=2.12"
-pydantic-graph = "2.57.0"
+pydantic-graph = "2.77.0"
 tiktoken = {version = ">=0.12.0", optional = true, markers = "extra == \"openai\""}
+truststore = {version = ">=0.10.5", markers = "sys_platform != \"emscripten\""}
 typing-inspection = ">=0.4.0"
 
 [package.extras]
-ag-ui = ["ag-ui-protocol (>=0.1.10,<1)", "starlette (>=0.46.2)"]
-anthropic = ["anthropic (>=1.12.1)"]
-bedrock = ["boto3 (>=1.42.63)"]
-bedrock-mantle = ["botocore (>=1.42.63)", "openai (>=3.26.0)"]
-cerebras = ["openai (>=3.26.0)"]
+ag-ui = ["ag-ui-protocol (>=0.1.10)", "starlette (>=0.46.2)"]
+anthropic = ["anthropic (>=1.15.0,<3)"]
+bedrock = ["boto3 (>=1.42.63,<2)"]
+bedrock-mantle = ["botocore (>=1.42.63,<2)", "openai (>=3.50.0,<4)"]
+cerebras = ["openai (>=3.50.0,<4)"]
 cli = ["argcomplete (>=3.5.0)", "prompt-toolkit (>=3)", "pyperclip (>=1.9.0)", "pyyaml (>=6.0.2)", "rich (>=13)"]
-cohere = ["cohere (>=5.20.6) ; platform_system != \"Emscripten\""]
-crusoe = ["openai (>=3.26.0)"]
-dbos = ["dbos (>=2.10.0)"]
+cohere = ["cohere (>=5.20.6,<8) ; platform_system != \"Emscripten\""]
+crusoe = ["openai (>=3.50.0,<4)"]
+dbos = ["dbos (>=3.4.0)"]
 duckduckgo = ["ddgs (>=9.0.0)"]
-evals = ["pydantic-evals (==2.57.0)"]
+elevenlabs-agents-realtime = ["websockets (>=14.0)"]
+elevenlabs-realtime = ["openai (>=3.50.0,<4)", "tiktoken (>=0.12.0)", "websockets (>=14.0)"]
+evals = ["pydantic-evals (==2.77.0)"]
 exa = ["exa-py (>=2.0.0)"]
-google = ["google-genai (>=2.30.0)"]
-google-realtime = ["google-genai (>=2.30.0)", "websockets (>=14.0)"]
-groq = ["groq (>=0.25.0)"]
+google = ["google-genai (>=2.34.0,<3)"]
+google-realtime = ["google-genai (>=2.34.0,<3)", "websockets (>=14.0)"]
+groq = ["groq (>=0.25.0,<2)"]
 huggingface = ["hf-xet (<1.5.0) ; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"aarch64\"", "huggingface-hub (>=1.3.4,<2.0.0)"]
+jsonschema = ["jsonschema (>=4.18)"]
 logfire = ["logfire[httpx] (>=4.39.0)", "opentelemetry-instrumentation-httpx (>=0.65b0)"]
 mcp = ["fastmcp-slim[client] (>=3.3.0,<5)"]
-mcp-tasks = ["fastmcp-slim[client] (>=4.0.0b1,<5)", "fastmcp-tasks (>=4.0.0b1,<5)"]
-mistral = ["mistralai (>=2.9.2)"]
-openai = ["openai (>=3.26.0)", "tiktoken (>=0.12.0)"]
-openai-realtime = ["openai (>=3.26.0)", "tiktoken (>=0.12.0)", "websockets (>=14.0)"]
-openrouter = ["openai (>=3.26.0)"]
-prefect = ["prefect (>=3.7.5)"]
+mcp-tasks = ["fastmcp-slim[client] (>=4.0.0,<5)", "fastmcp-tasks (>=4.0.0,<5)"]
+mistral = ["mistralai (>=3.1.0,<4)"]
+openai = ["openai (>=3.50.0,<4)", "tiktoken (>=0.12.0)"]
+openai-realtime = ["openai (>=3.50.0,<4)", "tiktoken (>=0.12.0)", "websockets (>=14.0)"]
+openrouter = ["openai (>=3.50.0,<4)"]
+prefect = ["prefect (>=3.9.0)"]
 realtime = ["websockets (>=14.0)"]
 retries = ["httpx (>=0.27)", "tenacity (>=8.2.3)"]
 sentence-transformers = ["sentence-transformers (>=5.2.0) ; python_version < \"3.14\""]
-snowflake = ["openai (>=3.26.0)"]
+snowflake = ["openai (>=3.50.0,<4)"]
 spec = ["pydantic-handlebars (>=0.1.0)", "pyyaml (>=6.0.2)"]
 tavily = ["tavily-python (>=0.5.0)"]
 temporal = ["temporalio (>=1.27.0)"]
-typesafe = ["typesafe-sdk (>=0.6.0)"]
+typesafe = ["typesafe-sdk (>=0.6.0,<1)"]
 ui = ["starlette (>=0.46.2)"]
-voyageai = ["voyageai (>=0.3.7) ; python_version < \"3.14\""]
+voyageai = ["voyageai (>=0.3.7,<1) ; python_version < \"3.14\""]
 web = ["starlette (>=1.3.1)", "uvicorn (>=0.38.0)"]
 web-fetch = ["markdownify (>=1.2)"]
-xai = ["xai-sdk (>=1.16.0)"]
-xai-realtime = ["openai (>=3.26.0)", "tiktoken (>=0.12.0)", "websockets (>=14.0)", "xai-sdk (>=1.16.0)"]
-zai = ["openai (>=3.26.0)"]
+xai = ["xai-sdk (>=1.21.0,<2)"]
+xai-realtime = ["openai (>=3.50.0,<4)", "tiktoken (>=0.12.0)", "websockets (>=14.0)", "xai-sdk (>=1.21.0,<2)"]
+zai = ["openai (>=3.50.0,<4)"]
 
 [[package]]
 name = "pydantic-core"
@@ -2917,14 +2927,14 @@ typing-extensions = ">=4.16.0"
 
 [[package]]
 name = "pydantic-graph"
-version = "2.57.0"
+version = "2.77.0"
 description = "Graph and state machine library"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "pydantic_graph-2.57.0-py3-none-any.whl", hash = "sha256:4c65193a1d8b58e3c6f29a15cbe7b96e1e255a1670a5bcb9a323b8600fc1686a"},
-    {file = "pydantic_graph-2.57.0.tar.gz", hash = "sha256:f848857baab4030c44b30de0c3ba650749d60f2295a0723645fb325f92191cf1"},
+    {file = "pydantic_graph-2.77.0-py3-none-any.whl", hash = "sha256:af69635b0d2efdbe947a146b46a2b258a8ec9f9a877d27609ffdf7311c16cc11"},
+    {file = "pydantic_graph-2.77.0.tar.gz", hash = "sha256:429439970c0f39105e9745e0b587860f5197cafe29bc54a5209a0016c63e299e"},
 ]
 
 [package.dependencies]
@@ -3067,40 +3077,40 @@ files = [
 
 [[package]]
 name = "pytest"
-version = "9.1.1"
+version = "9.2.0"
 description = "pytest: simple powerful testing with Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "pytest-9.1.1-py3-none-any.whl", hash = "sha256:37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"},
-    {file = "pytest-9.1.1.tar.gz", hash = "sha256:1088fbde8f2b49d95a549a195707afa7a76a3ce9bcadc26b6d71f0ffda5fe313"},
+    {file = "pytest-9.2.0-py3-none-any.whl", hash = "sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588"},
+    {file = "pytest-9.2.0.tar.gz", hash = "sha256:97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b"},
 ]
 
 [package.dependencies]
 colorama = {version = ">=0.4", markers = "sys_platform == \"win32\""}
-iniconfig = ">=1.0.1"
-packaging = ">=22"
-pluggy = ">=1.5,<2"
-pygments = ">=2.7.2"
+iniconfig = ">=2"
+packaging = ">=24"
+pluggy = ">=1.6,<2"
+pygments = ">=2.15"
 
 [package.extras]
-dev = ["argcomplete", "attrs (>=19.2)", "hypothesis (>=3.56)", "mock", "requests", "setuptools", "xmlschema"]
+dev = ["argcomplete", "asynctest ; python_version < \"3.11\"", "attrs (>=23.1)", "coverage (>=7.5)", "hypothesis (>=6.75)", "mock", "numpy (>=1.26)", "pexpect (>=4.9)", "pytest-xdist (>=3.5)", "pyyaml", "requests", "setuptools", "xmlschema"]
 
 [[package]]
 name = "pytest-asyncio"
-version = "1.4.1"
+version = "1.5.0"
 description = "Pytest support for asyncio"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "pytest_asyncio-1.4.1-py3-none-any.whl", hash = "sha256:507afa78ec77c6661164ef1a2368bc7820383fd1a14b2a7f813de8b5a92949cc"},
-    {file = "pytest_asyncio-1.4.1.tar.gz", hash = "sha256:e8266eb094e5ee9ffdb2068c9836f33e209ea77a970eb846933d416b5602669b"},
+    {file = "pytest_asyncio-1.5.0-py3-none-any.whl", hash = "sha256:557f255ee03cc84f84a8d5f438bc9c6e0f714bf86970ae743c7ecb5a38d7e07d"},
+    {file = "pytest_asyncio-1.5.0.tar.gz", hash = "sha256:92c8fa83ca419fd0d4bd6a34df6520dae435841d3733c319343249492adf37f7"},
 ]
 
 [package.dependencies]
-pytest = ">=8.4,<10"
+pytest = ">=8.4"
 typing-extensions = {version = ">=4.12", markers = "python_version < \"3.13\""}
 
 [package.extras]
@@ -3977,15 +3987,15 @@ test = ["argcomplete (>=3.0.3) ; python_version < \"3.12\"", "argcomplete (>=3.5
 
 [[package]]
 name = "truststore"
-version = "0.10.4"
+version = "0.10.5"
 description = "Verify certificates using native system trust stores"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 markers = "sys_platform != \"emscripten\""
 files = [
-    {file = "truststore-0.10.4-py3-none-any.whl", hash = "sha256:adaeaecf1cbb5f4de3b1959b42d41f6fab57b2b1666adb59e89cb0b53361d981"},
-    {file = "truststore-0.10.4.tar.gz", hash = "sha256:9d91bd436463ad5e4ee4aba766628dd6cd7010cf3e2461756b3303710eebc301"},
+    {file = "truststore-0.10.5-py3-none-any.whl", hash = "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"},
+    {file = "truststore-0.10.5.tar.gz", hash = "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd"},
 ]
 
 [[package]]
@@ -4465,4 +4475,4 @@ mcp = ["fastmcp"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "7bfd57d2b1f35ab89fc1cf9c9f9465c1a0abb02d5dcd34af2067b0705aafbd0e"
+content-hash = "ea7d9e858d655f6fe21c9f749ddc981a1c50bf6ef0e26bb7a9b00fe7e11027df"
